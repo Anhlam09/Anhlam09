@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./neural-pulse-lattice.svg" alt="Anh Lam — neural pulse lattice" width="100%" />
+  <img src="./neural-pulse-lattice.svg?v=2" alt="Anh Lam — neural pulse lattice" width="100%" />
 </p>
 
 ### transmission
